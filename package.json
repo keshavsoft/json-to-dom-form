@@ -1,39 +1,30 @@
 {
   "name": "json-to-dom-form",
-  "version": "1.2.1",
-  "description": "Standalone, config-driven Form renderer built on top of json-to-dom",
+  "version": "1.12.1",
+  "description": "Standalone, config-driven Table renderer built on top of json-to-dom",
   "type": "module",
-  "main": "src/v1/index.js",
+  "main": "src/index.js",
   "files": [
     "src",
     "docs",
     "README.md"
   ],
   "exports": {
-    ".": "./src/v4/index.js",
-    "./v1": "./src/v1/index.js",
-    "./v2": "./src/v2/index.js",
-    "./v3": "./src/v3/index.js",
-    "./v4": "./src/v4/index.js"
+    ".": "./src/index.js"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build"
+    "build": "npx @keshavsoft/build-cli"
   },
   "keywords": [
     "json-to-dom",
-    "form",
+    "table",
     "renderer",
-    "input",
-    "search"
+    "aggregates",
+    "totals"
   ],
   "author": "KeshavSoft",
   "license": "MIT",
-  "devDependencies": {
-    "vite": "^5.4.2"
-  },
   "dependencies": {
-    "@keshavsoft/json-to-dom": "^1.31.3",
-    "json-to-spec": "^20.1.0"
+    "json-renderers-build-form": "^1.10.1"
   }
 }
