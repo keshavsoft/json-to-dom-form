@@ -5267,10 +5267,10 @@ var kr = (e, t, n = {}) => {
 hr(K);
 // src/v13/container/click/cancel/controlInstructions.json
 var Ar = [{
-	narration: "Identify the clicked Cancel button.",
+	narration: "Identify the clicked Reset button.",
 	sourcePath: { fileName: "root" },
 	func: "closest",
-	arguments: { selector: "#btn-cancel" }
+	arguments: { selector: "#form-simple-reset-button-id" }
 }], q = {
 	findForm: [{
 		narration: "Find the form element containing the Cancel button.",
@@ -5298,7 +5298,7 @@ var Ar = [{
 	narration: "Identify the clicked Submit button.",
 	sourcePath: { fileName: "root" },
 	func: "closest",
-	arguments: { selector: "#btn-submit" }
+	arguments: { selector: "#form-simple-submit-button-id" }
 }], Mr = {
 	findForm: [{
 		narration: "Find the form element containing the Submit button.",
@@ -5325,22 +5325,32 @@ var Ar = [{
 			func: "mapNamedValues"
 		}
 	]
-}, Nr = [J, ({ event: e, container: t, form: n }) => {
+}, Nr = ({ event: e, container: t, form: n }) => {
 	let r = K(e, jr);
 	if (!r || !t.contains(r)) return !1;
 	e.preventDefault();
 	let i = G(r, Mr.findControls);
 	return n.actions.onSubmit?.(i ?? {}), !0;
-}], Pr = ({ container: e, getForm: t }) => {
+}, Pr = ({ container: e, getForm: t }) => {
 	fr(e, pr, { onClick: (n) => {
+		console.log("FORM CLICK RECEIVED:", n.target);
 		let r = t();
-		if (r) {
-			for (let t of Nr) if (t({
-				event: n,
-				container: e,
-				form: r
-			})) break;
+		if (!r) {
+			console.log("FORM INSTANCE NOT FOUND");
+			return;
 		}
+		let i = J({
+			event: n,
+			container: e,
+			form: r
+		});
+		if (console.log("CANCEL RESULT:", i), i) return;
+		let a = Nr({
+			event: n,
+			container: e,
+			form: r
+		});
+		console.log("SUBMIT RESULT:", a);
 	} });
 }, Fr = /* @__PURE__ */ new WeakMap(), Y = ({ targetContainerId: e, form: t } = {}) => {
 	if (typeof document > "u" || !e || !t) return;

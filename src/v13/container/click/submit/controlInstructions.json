@@ -1,8 +1,12 @@
 [
   {
-    "narration": "Identify the clicked Submit button.",
-    "sourcePath": { "fileName": "root" },
-    "func": "closest",
-    "arguments": { "selector": "#btn-submit" }
+      "narration": "Identify the clicked Submit button.",
+      "sourcePath": {
+          "fileName": "root"
+      },
+      "func": "closest",
+      "arguments": {
+          "selector": "#form-simple-submit-button-id"
+      }
   }
 ]
