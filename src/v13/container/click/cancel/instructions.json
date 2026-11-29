@@ -1,0 +1,36 @@
+{
+    "findForm": [
+        {
+            "narration": "Find the form element containing the Cancel button.",
+            "sourcePath": {
+                "fileName": "root"
+            },
+            "func": "closest",
+            "arguments": {
+                "selector": "form"
+            }
+        }
+    ],
+    "findControls": [
+        {
+            "narration": "Find the form element containing the Cancel button.",
+            "sourcePath": {
+                "fileName": "root"
+            },
+            "func": "closest",
+            "arguments": {
+                "selector": "form"
+            }
+        },
+        {
+            "narration": "Find all editable controls inside the form.",
+            "sourcePath": {
+                "fileName": "previous"
+            },
+            "func": "querySelectorAll",
+            "arguments": {
+                "selector": "input, select, textarea"
+            }
+        }
+    ]
+}

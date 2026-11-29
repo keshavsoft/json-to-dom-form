@@ -1,0 +1,1 @@
+{"tagName":"button","classList":"list-group-item list-group-item-action text-start","attributes":{"type":"button","data-record-index":"{{index}}"},"children":[{"tagName":"span","classList":"fw-semibold","textContent":"{{itemName}}"},{"tagName":"small","classList":"d-block text-secondary","textContent":"{{category}}"}]}

@@ -1,0 +1,16 @@
+{
+  "name": "json-to-dom-form-multiple-presentations-sample",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@keshavsoft/json-to-tag": "^1.13.1",
+    "json-to-dom-form": "file:../../..",
+    "json-to-dom-table": "file:../../../../json-to-dom-table"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+    "findForm": [
+        {
+            "narration": "Find the form element containing the Submit button.",
+            "sourcePath": {
+                "fileName": "root"
+            },
+            "func": "closest",
+            "arguments": {
+                "selector": "form"
+            }
+        }
+    ],
+    "findControls": [
+        {
+            "narration": "Find the form element containing the Submit button.",
+            "sourcePath": {
+                "fileName": "root"
+            },
+            "func": "closest",
+            "arguments": {
+                "selector": "form"
+            }
+        },
+        {
+            "narration": "Find all named form controls in document order.",
+            "sourcePath": {
+                "fileName": "previous"
+            },
+            "func": "querySelectorAll",
+            "arguments": {
+                "selector": "input[name], select[name], textarea[name]"
+            }
+        },
+        {
+            "narration": "Read each control value and map it to its name.",
+            "sourcePath": {
+                "fileName": "previous"
+            },
+            "func": "mapNamedValues"
+        }
+    ]
+}

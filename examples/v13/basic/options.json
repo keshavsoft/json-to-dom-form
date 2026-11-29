@@ -1,0 +1,24 @@
+{
+    "head": {
+        "title": "Item Entry",
+        "subtitle": "Enter item details and submit the business object."
+    },
+    "foot": {
+        "buttons": [
+            {
+                "id": "btn-cancel",
+                "name": "cancel",
+                "label": "Cancel",
+                "type": "button",
+                "class": "px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-md shadow-sm hover:bg-gray-50"
+            },
+            {
+                "id": "btn-submit",
+                "name": "submit",
+                "label": "Submit",
+                "type": "button",
+                "class": "px-4 py-2 text-sm font-medium text-white bg-blue-600 border border-transparent rounded-md shadow-sm hover:bg-blue-700"
+            }
+        ]
+    }
+}

@@ -1,0 +1,1 @@
+{"tagName":"details","classList":"border rounded p-3 mb-2","children":[{"tagName":"summary","classList":"fw-semibold","textContent":"{{itemName}}"},{"tagName":"div","classList":"pt-3 small","children":[{"tagName":"p","textContent":"Category: {{category}}"},{"tagName":"p","textContent":"Quantity: {{quantity}}"},{"tagName":"p","textContent":"Amount: {{amount}}"}]}]}

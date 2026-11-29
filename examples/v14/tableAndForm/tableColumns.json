@@ -1,0 +1,26 @@
+[
+    {
+        "columnName": "itemName",
+        "label": "Item Name",
+        "type": "text",
+        "width": "260px"
+    },
+    {
+        "columnName": "category",
+        "label": "Category",
+        "type": "text",
+        "width": "180px"
+    },
+    {
+        "columnName": "quantity",
+        "label": "Quantity",
+        "type": "text",
+        "width": "100px"
+    },
+    {
+        "columnName": "amount",
+        "label": "Amount",
+        "type": "text",
+        "width": "120px"
+    }
+]

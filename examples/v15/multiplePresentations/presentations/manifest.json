@@ -1,0 +1,122 @@
+{
+  "source": {
+    "data": "../data/data.json",
+    "columns": "../data/columns.json"
+  },
+  "panes": [
+    {
+      "id": "table-pane",
+      "title": "Table",
+      "kind": "package",
+      "renderer": "json-to-dom-table"
+    },
+    {
+      "id": "form-pane",
+      "title": "Form",
+      "kind": "package",
+      "renderer": "json-to-dom-form"
+    },
+    {
+      "id": "cards-pane",
+      "title": "Cards",
+      "kind": "json-to-tag",
+      "definition": "cards.json"
+    },
+    {
+      "id": "unordered-list-pane",
+      "title": "Unordered list",
+      "kind": "json-to-tag",
+      "definition": "unorderedList.json"
+    },
+    {
+      "id": "ordered-list-pane",
+      "title": "Ordered list",
+      "kind": "json-to-tag",
+      "definition": "orderedList.json"
+    },
+    {
+      "id": "select-pane",
+      "title": "Select",
+      "kind": "json-to-tag",
+      "definition": "select.json"
+    },
+    {
+      "id": "datalist-pane",
+      "title": "Datalist",
+      "kind": "json-to-tag",
+      "definition": "datalist.json"
+    },
+    {
+      "id": "accordion-pane",
+      "title": "Accordion",
+      "kind": "json-to-tag",
+      "definition": "accordion.json"
+    },
+    {
+      "id": "menu-pane",
+      "title": "Menu",
+      "kind": "json-to-tag",
+      "definition": "menu.json"
+    },
+    {
+      "id": "tabs-pane",
+      "title": "Tabs",
+      "kind": "json-to-tag",
+      "definition": "tabs.json"
+    },
+    {
+      "id": "tree-pane",
+      "title": "Tree view",
+      "kind": "json-to-tag",
+      "definition": "tree.json"
+    },
+    {
+      "id": "description-pane",
+      "title": "Description list",
+      "kind": "json-to-tag",
+      "definition": "descriptionList.json"
+    },
+    {
+      "id": "list-detail-pane",
+      "title": "List detail",
+      "kind": "json-to-tag",
+      "definition": "listDetail.json"
+    },
+    {
+      "id": "badges-pane",
+      "title": "Badges / chips",
+      "kind": "json-to-tag",
+      "definition": "badge.json"
+    },
+    {
+      "id": "carousel-pane",
+      "title": "Carousel",
+      "kind": "json-to-tag",
+      "definition": "carouselSlide.json"
+    },
+    {
+      "id": "progress-pane",
+      "title": "Progress",
+      "kind": "json-to-tag",
+      "definition": "progress.json"
+    },
+    {
+      "id": "dialog-pane",
+      "title": "Dialog",
+      "kind": "json-to-tag",
+      "definition": "dialog.json"
+    },
+    {
+      "id": "disclosure-pane",
+      "title": "Disclosure",
+      "kind": "json-to-tag",
+      "definition": "disclosure.json"
+    },
+    {
+      "id": "breadcrumb-pane",
+      "title": "Breadcrumb",
+      "kind": "json-to-tag",
+      "definition": "breadcrumb.json"
+    }
+  ]
+}

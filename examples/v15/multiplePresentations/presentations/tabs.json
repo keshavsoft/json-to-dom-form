@@ -1,0 +1,1 @@
+{"tagName":"button","classList":"nav-link","attributes":{"type":"button","role":"tab","data-record-index":"{{index}}","aria-selected":"false"},"textContent":"{{itemName}}"}

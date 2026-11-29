@@ -1,0 +1,1 @@
+{"tagName":"li","classList":"py-2","attributes":{"data-record-index":"{{index}}"},"children":[{"tagName":"strong","textContent":"{{itemName}}"},{"tagName":"span","classList":"small text-secondary ms-2","textContent":"{{quantity}} units · {{amount}}"}]}

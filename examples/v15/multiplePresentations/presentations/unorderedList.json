@@ -1,0 +1,1 @@
+{"tagName":"li","classList":"list-group-item d-flex justify-content-between","attributes":{"data-record-index":"{{index}}"},"children":[{"tagName":"span","textContent":"{{itemName}}"},{"tagName":"span","classList":"badge text-bg-secondary","textContent":"{{category}}"}]}

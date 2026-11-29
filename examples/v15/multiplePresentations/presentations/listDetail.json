@@ -1,0 +1,1 @@
+{"tagName":"button","classList":"list-group-item list-group-item-action text-start","attributes":{"type":"button","data-record-index":"{{index}}"},"textContent":"{{itemName}}"}

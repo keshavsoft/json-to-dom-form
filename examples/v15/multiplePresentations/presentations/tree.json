@@ -1,0 +1,1 @@
+{"tagName":"li","classList":"py-1 record-link","attributes":{"data-record-index":"{{index}}"},"textContent":"{{itemName}}"}

@@ -1,0 +1,87 @@
+{
+  "existingPackages": [
+    {
+      "pane": "table-pane",
+      "package": "json-to-dom-table",
+      "version": "21.0.0",
+      "behavior": "Search, sorting, and public repaintBody API are owned by the existing package."
+    },
+    {
+      "pane": "form-pane",
+      "package": "json-to-dom-form",
+      "version": "1.13.0",
+      "behavior": "Cancel and Submit are owned by the existing Form package."
+    }
+  ],
+  "jsonToTagPresentations": [
+    {
+      "pane": "cards-pane",
+      "behavior": "Record selection"
+    },
+    {
+      "pane": "unordered-list-pane",
+      "behavior": "Record selection"
+    },
+    {
+      "pane": "ordered-list-pane",
+      "behavior": "Record selection"
+    },
+    {
+      "pane": "select-pane",
+      "behavior": "Selection change"
+    },
+    {
+      "pane": "datalist-pane",
+      "behavior": "Suggestion selection"
+    },
+    {
+      "pane": "accordion-pane",
+      "behavior": "Native details/summary disclosure"
+    },
+    {
+      "pane": "menu-pane",
+      "behavior": "Action selection"
+    },
+    {
+      "pane": "tabs-pane",
+      "behavior": "Active tab and panel switching"
+    },
+    {
+      "pane": "tree-pane",
+      "behavior": "Grouped record selection"
+    },
+    {
+      "pane": "description-pane",
+      "behavior": "Static label/value presentation"
+    },
+    {
+      "pane": "list-detail-pane",
+      "behavior": "Selection updates detail"
+    },
+    {
+      "pane": "badges-pane",
+      "behavior": "Category count summary"
+    },
+    {
+      "pane": "carousel-pane",
+      "behavior": "Previous/next slide"
+    },
+    {
+      "pane": "progress-pane",
+      "behavior": "Quantity visualization"
+    },
+    {
+      "pane": "dialog-pane",
+      "behavior": "Native dialog open/close"
+    },
+    {
+      "pane": "disclosure-pane",
+      "behavior": "Native details/summary disclosure"
+    },
+    {
+      "pane": "breadcrumb-pane",
+      "behavior": "Static breadcrumb presentation"
+    }
+  ],
+  "futureExtractionRule": "Do not create a package merely because a visual pattern exists. Evaluate whether reusable behavior, state, event handling, or a stable API exists."
+}

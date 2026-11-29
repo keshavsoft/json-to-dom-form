@@ -1,0 +1,1 @@
+{"tagName":"div","classList":"row g-2 border-bottom py-2","children":[{"tagName":"dt","classList":"col-5 text-secondary small","textContent":"{{label}}"},{"tagName":"dd","classList":"col-7 mb-0 small","textContent":"{{value}}"}]}

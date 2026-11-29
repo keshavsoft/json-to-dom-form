@@ -1,0 +1,1 @@
+{"tagName":"div","classList":"mb-3","children":[{"tagName":"div","classList":"d-flex justify-content-between small mb-1","children":[{"tagName":"span","textContent":"{{itemName}}"},{"tagName":"span","textContent":"{{quantity}} units"}]},{"tagName":"progress","classList":"w-100","attributes":{"max":"100","value":"{{progressValue}}"} }]}

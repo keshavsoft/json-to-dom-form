@@ -1,0 +1,24 @@
+{
+    "head": {
+        "title": "Add Item",
+        "subtitle": "Submit this form to add a row to the table."
+    },
+    "foot": {
+        "buttons": [
+            {
+                "id": "btn-cancel",
+                "name": "cancel",
+                "label": "Cancel",
+                "type": "button",
+                "class": "px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-md"
+            },
+            {
+                "id": "btn-submit",
+                "name": "submit",
+                "label": "Save",
+                "type": "button",
+                "class": "px-4 py-2 text-sm font-medium text-white bg-blue-600 rounded-md"
+            }
+        ]
+    }
+}

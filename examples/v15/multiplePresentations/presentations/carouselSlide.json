@@ -1,0 +1,1 @@
+{"tagName":"article","classList":"card","children":[{"tagName":"div","classList":"card-body","children":[{"tagName":"h3","classList":"h6","textContent":"{{itemName}}"},{"tagName":"p","classList":"small text-secondary mb-0","textContent":"{{category}} · {{quantity}} units · {{amount}}"}]}]}
