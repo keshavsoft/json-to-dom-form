@@ -30,14 +30,14 @@ const showBusinessObject = record => {
 
 const renderOtherPresentations = () => {
     const renderers = [
-        ["cards-container",renderCards],["unordered-list-container",renderUnorderedList],
-        ["ordered-list-container",renderOrderedList],["select-container",renderSelect],
-        ["datalist-container",renderDatalist],["accordion-container",renderAccordion],
-        ["menu-container",renderMenu],["tabs-container",renderTabs],["tree-container",renderTree],
-        ["description-list-container",renderDescriptionList],["list-detail-container",renderListDetail],["badges-container",renderBadges],
-        ["carousel-container",renderCarousel],["progress-container",renderProgress],
-        ["dialog-container",renderDialog],["disclosure-container",renderDisclosure],
-        ["breadcrumb-container",renderBreadcrumb]
+        ["cards-container", renderCards], ["unordered-list-container", renderUnorderedList],
+        ["ordered-list-container", renderOrderedList], ["select-container", renderSelect],
+        ["datalist-container", renderDatalist], ["accordion-container", renderAccordion],
+        ["menu-container", renderMenu], ["tabs-container", renderTabs], ["tree-container", renderTree],
+        ["description-list-container", renderDescriptionList], ["list-detail-container", renderListDetail], ["badges-container", renderBadges],
+        ["carousel-container", renderCarousel], ["progress-container", renderProgress],
+        ["dialog-container", renderDialog], ["disclosure-container", renderDisclosure],
+        ["breadcrumb-container", renderBreadcrumb]
     ];
     renderers.forEach(([id, renderer]) => {
         const container = document.getElementById(id);
@@ -59,7 +59,22 @@ const renderForm = () => {
         columns,
         options: formOptions,
         actions: {
-            onSubmit: businessObject => {
+            onSubmit: (businessObject) => {
+                const newRecord = { ...businessObject };
+
+                newRecord.quantity = Number(newRecord.quantity);
+                newRecord.amount = Number(newRecord.amount);
+
+                appState.data.push(newRecord);
+
+                appState.table.repaintBody({ data: appState.data });
+
+                document.getElementById("submit-result").textContent =
+                    JSON.stringify(newRecord, null, 2);
+
+                updateStateCount();
+            },
+            onSubmit1: businessObject => {
                 const record = { ...businessObject };
                 columns.forEach(column => {
                     if (column.dataType === "number" && record[column.key] !== "") record[column.key] = Number(record[column.key]);

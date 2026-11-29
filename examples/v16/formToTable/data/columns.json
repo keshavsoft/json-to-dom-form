@@ -1,0 +1,6 @@
+[
+    { "key": "itemName", "field": "itemName", "columnName": "itemName", "label": "Item Name", "type": "text", "dataType": "string", "placeholder": "Enter item name...", "isVisible": true },
+    { "key": "category", "field": "category", "columnName": "category", "label": "Category", "type": "text", "dataType": "string", "placeholder": "Enter category...", "isVisible": true },
+    { "key": "quantity", "field": "quantity", "columnName": "quantity", "label": "Quantity", "type": "number", "dataType": "number", "placeholder": "Enter quantity...", "isVisible": true },
+    { "key": "amount", "field": "amount", "columnName": "amount", "label": "Amount", "type": "number", "dataType": "number", "placeholder": "Enter amount...", "isVisible": true }
+]
