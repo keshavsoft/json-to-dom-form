@@ -18,10 +18,7 @@ var e = Object.defineProperty, t = (t, n) => {
 	version: "42.1.4",
 	name: "json-to-dom"
 }, a = (e) => {
-	e && (globalThis.ks ??= {}, globalThis.ks.jsonToDom = {
-		meta: i,
-		appendToDom: e
-	});
+	e && (globalThis.ks ??= {}, globalThis.ks.jsonToDom ??= {}, globalThis.ks.jsonToDom.meta = i, globalThis.ks.jsonToDom.appendToDom = e);
 }, o = {
 	version: "1.13.1",
 	description: "JSON-to-DOM engine powered by decoupled external-action traversal engine"
@@ -129,7 +126,7 @@ var _ = {
 	return c ? (Array.isArray(i) || i instanceof NodeList || i instanceof HTMLCollection ? o === "prepend" ? c.prepend(...i) : c.append(...i) : o === "prepend" ? c.prepend(i) : (c.innerHTML = "", c.append(i)), s && console.log("renderToDom 2 (mounted):", c), c) : null;
 };
 v(y);
-// node_modules/@keshavsoft/json-to-dom/src/v42/index.js
+// node_modules/@keshavsoft/json-to-dom/src/v43/index.js
 var ie = ({ jsonSpec: e, targetHtmlId: t, appendPosition: n, showLog: r }) => y({
 	buildSpec: re(e),
 	targetHtmlId: t,
@@ -5056,20 +5053,19 @@ var zn = (e) => typeof e == "object" && !!e && !Array.isArray(e), Bn = Array.fro
 };
 Gn(Kn);
 // node_modules/json-renderers-build-form/src/v10/index.js
-var qn = ({ type: e, data: t, columns: n, options: r, targetHtmlId: i, classToApply: a = "", appendPosition: o = "replace", showLog: s }) => ie({
+var qn = ({ type: e, data: t, columns: n, targetHtmlId: r, classToApply: i = "", appendPosition: a = "replace", showLog: o }) => ie({
 	jsonSpec: Kn({
 		instructionMainKey: "form",
 		instructionSubKey: e,
 		data: {
 			columns: n,
 			data: t
-		},
-		options: r
+		}
 	}),
-	targetHtmlId: i,
-	appendPosition: o,
-	classToApply: a,
-	showLog: s
+	targetHtmlId: r,
+	appendPosition: a,
+	classToApply: i,
+	showLog: o
 });
 oe(qn);
 // node_modules/dom-primitive-bindings/src/v9/register/meta.js
