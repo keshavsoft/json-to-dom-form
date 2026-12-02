@@ -1,6 +1,6 @@
 {
   "name": "json-to-dom-form",
-  "version": "1.13.3",
+  "version": "1.13.4",
   "description": "Standalone, config-driven Table renderer built on top of json-to-dom",
   "type": "module",
   "main": "src/index.js",
