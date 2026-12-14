@@ -1,6 +1,6 @@
-import hookClick from "./click/index.js";
+// import hookClick from "./click/index.js";
 
-const containerFormMap = new WeakMap();
+// const containerFormMap = new WeakMap();
 
 /** Registers the delegated click listener once per form container. */
 export const hookContainer = ({ targetContainerId, form } = {}) => {
@@ -9,12 +9,15 @@ export const hookContainer = ({ targetContainerId, form } = {}) => {
     const container = document.getElementById(targetContainerId);
     if (!container) return;
 
-    const alreadyBound = containerFormMap.has(container);
-    containerFormMap.set(container, form);
-    if (alreadyBound) return;
+    container.addEventListener("click", (event) => {
+        const target = event.target;
+        const localId = target.id
 
-    const getForm = () => containerFormMap.get(container);
-    hookClick({ container, getForm });
+        if (localId === "form-simple-submit-button-id") {
+            const form = target.closest("form");
+            console.log("Button was clicked!", form);
+        };
+    });
 };
 
 export default hookContainer;
